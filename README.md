@@ -32,10 +32,10 @@ Principal-level engineer in Belfast, building software professionally since 2000
 
 Latest from the [Strong Password Meter blog](https://www.strongpasswordmeter.com/en/blog):
 
-- [Microsoft 365 device-code phishing: a password reset isn&#39;t enough](https://www.strongpasswordmeter.com/en/blog/microsoft-365-device-code-phishing-rogue-devices) `2 days ago`
-- [RuneScape breach: change your Jagex password and restore your authenticator](https://www.strongpasswordmeter.com/en/blog/runescape-password-authenticator-reset) `6 days ago`
+- [Microsoft 365 device-code phishing: a password reset isn&#39;t enough](https://www.strongpasswordmeter.com/en/blog/microsoft-365-device-code-phishing-rogue-devices) `3 days ago`
+- [RuneScape breach: change your Jagex password and restore your authenticator](https://www.strongpasswordmeter.com/en/blog/runescape-password-authenticator-reset) `1 week ago`
 - [College Board password resets: recover your account before your deadline](https://www.strongpasswordmeter.com/en/blog/college-board-account-recovery) `1 week ago`
-- [1Password&#39;s November breach: watch your inbox, not every password](https://www.strongpasswordmeter.com/en/blog/1password-breach-phishing-vault-safety) `1 week ago`
+- [1Password&#39;s November breach: watch your inbox, not every password](https://www.strongpasswordmeter.com/en/blog/1password-breach-phishing-vault-safety) `2 weeks ago`
 - [VMware vCenter login bypass: patch it, then inspect admin access](https://www.strongpasswordmeter.com/en/blog/vmware-vcenter-login-bypass-admin-access) `2 weeks ago`
 
 ## Stack
